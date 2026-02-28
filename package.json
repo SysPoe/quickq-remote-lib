@@ -1,0 +1,45 @@
+{
+  "name": "quickq-remote",
+  "version": "1.0.0",
+  "description": "TypeScript library for controlling Chamsys QuickQ lighting desks via Qt Remote Objects protocol",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "quickq-cli": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "example": "ts-node ../example/index.ts",
+    "example:advanced": "ts-node ../example/advanced.ts",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run clean && npm run build"
+  },
+  "keywords": [
+    "lighting",
+    "dmx",
+    "chamsys",
+    "quickq",
+    "magicq",
+    "qt-remote-objects",
+    "lighting-desk",
+    "stage-lighting"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^14.0.3",
+    "inquirer": "^8.2.7"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^8.2.12",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}
